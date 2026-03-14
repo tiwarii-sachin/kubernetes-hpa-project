@@ -42,9 +42,7 @@ kubernetes-hpa-project
 ├── service.yaml
 ├── hpa.yaml
 ├── README.md
-└── screenshots
-    ├── pods.png
-    ├── hpa.png
+
 🚀 Deployment Steps
 1️⃣ Deploy Application
 kubectl apply -f deployment.yaml
